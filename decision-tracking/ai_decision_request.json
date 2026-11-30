@@ -1,19 +1,19 @@
 {
   "trigger_type": "NEW_BUY_SIGNAL",
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "subject": {
-    "ticker": "6862.HK",
-    "name": "海底捞",
-    "code": "06862",
-    "current_price": 9.745,
-    "trigger_reason": "价格 9.745 触及买点 10.0"
+    "ticker": "002714.SZ",
+    "name": "牧原股份",
+    "code": "002714",
+    "current_price": 42.220001220703125,
+    "trigger_reason": "价格 42.220 触及买点 44.76"
   },
   "context": {
     "portfolio_state": {
       "initial_capital": 500000.0,
       "cash": 44789.0,
-      "net_value": NaN,
-      "total_return_pct": NaN,
+      "net_value": 392858.9979066849,
+      "total_return_pct": -21.4282,
       "positions": {
         "1522.HK": {
           "name": "京投交通科技",
