@@ -2,16 +2,16 @@
   "meta": {
     "template_version": "V5.5.22",
     "engine_version": "V4.0",
-    "generated_at": "2026-12-11 01:43:55",
+    "generated_at": "2026-12-11 02:08:31",
     "latest_trade_date": "2026-12-11"
   },
   "portfolio": {
     "initial_capital": 500000.0,
     "cash": 44789.0,
-    "market_value": 343879.99,
-    "net_value": 388668.99,
-    "total_return_pct": -22.2662,
-    "position_ratio_pct": 68.776,
+    "market_value": 344509.99,
+    "net_value": 389298.99,
+    "total_return_pct": -22.1402,
+    "position_ratio_pct": 68.902,
     "positions": [
       {
         "name": "中国食品",
@@ -19,12 +19,12 @@
         "ticker": "0506.HK",
         "shares": 13000,
         "avg_cost": 3.973462,
-        "close": 3.82,
-        "change_pct": 2.139,
-        "market_value": 49660.0,
-        "unrealized": -1995.01,
+        "close": 3.86,
+        "change_pct": 1.0471,
+        "market_value": 50180.0,
+        "unrealized": -1475.01,
         "sell_trigger": 5.31,
-        "weight_pct": 12.7769,
+        "weight_pct": 12.8898,
         "status": "实时"
       },
       {
@@ -33,12 +33,12 @@
         "ticker": "0882.HK",
         "shares": 40000,
         "avg_cost": 2.55,
-        "close": 1.85,
-        "change_pct": 0.0,
-        "market_value": 74000.0,
-        "unrealized": -28000.0,
+        "close": 1.84,
+        "change_pct": -0.5405,
+        "market_value": 73600.0,
+        "unrealized": -28400.0,
         "sell_trigger": 4.5,
-        "weight_pct": 19.0393,
+        "weight_pct": 18.9058,
         "status": "实时"
       },
       {
@@ -48,11 +48,11 @@
         "shares": 360000,
         "avg_cost": 0.290822,
         "close": 0.174,
-        "change_pct": -0.5714,
+        "change_pct": 0.0,
         "market_value": 62640.0,
         "unrealized": -42055.92,
         "sell_trigger": 0.6,
-        "weight_pct": 16.1165,
+        "weight_pct": 16.0905,
         "status": "实时"
       },
       {
@@ -61,12 +61,12 @@
         "ticker": "3320.HK",
         "shares": 17000,
         "avg_cost": 5.227059,
-        "close": 4.49,
-        "change_pct": 1.5837,
-        "market_value": 76330.0,
-        "unrealized": -12530.01,
+        "close": 4.52,
+        "change_pct": 0.6682,
+        "market_value": 76840.0,
+        "unrealized": -12020.0,
         "sell_trigger": 9.0,
-        "weight_pct": 19.6388,
+        "weight_pct": 19.738,
         "status": "实时"
       },
       {
@@ -76,11 +76,11 @@
         "shares": 250000,
         "avg_cost": 0.432,
         "close": 0.325,
-        "change_pct": 1.5625,
+        "change_pct": 0.0,
         "market_value": 81250.0,
         "unrealized": -26750.0,
         "sell_trigger": 1.0,
-        "weight_pct": 20.9047,
+        "weight_pct": 20.8708,
         "status": "实时"
       }
     ]
