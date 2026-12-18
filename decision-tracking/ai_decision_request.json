@@ -1,19 +1,19 @@
 {
   "trigger_type": "NEW_BUY_SIGNAL",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "subject": {
     "ticker": "002714.SZ",
     "name": "牧原股份",
     "code": "002714",
-    "current_price": 43.209999084472656,
-    "trigger_reason": "价格 43.210 触及买点 44.76"
+    "current_price": 42.29999923706055,
+    "trigger_reason": "价格 42.300 触及买点 44.76"
   },
   "context": {
     "portfolio_state": {
       "initial_capital": 500000.0,
       "cash": 41031.0,
-      "net_value": 392335.9953728914,
-      "total_return_pct": -21.5328,
+      "net_value": 385353.99759984016,
+      "total_return_pct": -22.9292,
       "positions": {
         "1522.HK": {
           "name": "京投交通科技",
