@@ -1,17 +1,17 @@
 {
   "meta": {
-    "template_version": "V5.5.12",
-    "engine_version": "V3.1",
-    "generated_at": "2026-12-18 15:11:13",
-    "latest_trade_date": "2026-12-18"
+    "template_version": "V5.5.22",
+    "engine_version": "V4.0",
+    "generated_at": "2026-12-22 15:59:28",
+    "latest_trade_date": "2026-12-22"
   },
   "portfolio": {
     "initial_capital": 500000.0,
     "cash": 37004.0,
-    "market_value": 349723.0,
-    "net_value": 386727.0,
-    "total_return_pct": -22.6546,
-    "position_ratio_pct": 69.9446,
+    "market_value": 347445.0,
+    "net_value": 384449.0,
+    "total_return_pct": -23.1102,
+    "position_ratio_pct": 69.489,
     "positions": [
       {
         "name": "中国食品",
@@ -19,13 +19,13 @@
         "ticker": "0506.HK",
         "shares": 10000,
         "avg_cost": 4.03,
-        "close": 4.03,
-        "change_pct": 0.0,
-        "market_value": 40300.0,
-        "unrealized": 0.0,
+        "close": 3.845,
+        "change_pct": -0.1299,
+        "market_value": 38450.0,
+        "unrealized": -1850.0,
         "sell_trigger": 5.31,
-        "weight_pct": 10.4208,
-        "status": "占位"
+        "weight_pct": 10.0013,
+        "status": "实时"
       },
       {
         "name": "天津发展",
@@ -33,12 +33,12 @@
         "ticker": "0882.HK",
         "shares": 41000,
         "avg_cost": 2.532073,
-        "close": 1.925,
-        "change_pct": 0.5222,
-        "market_value": 78925.0,
-        "unrealized": -24889.99,
+        "close": 1.96,
+        "change_pct": 1.292,
+        "market_value": 80360.0,
+        "unrealized": -23454.99,
         "sell_trigger": 4.5,
-        "weight_pct": 20.4085,
+        "weight_pct": 20.9026,
         "status": "实时"
       },
       {
@@ -47,12 +47,12 @@
         "ticker": "1522.HK",
         "shares": 441000,
         "avg_cost": 0.27143,
-        "close": 0.178,
-        "change_pct": 1.7143,
-        "market_value": 78498.0,
-        "unrealized": -41202.63,
+        "close": 0.175,
+        "change_pct": -3.8462,
+        "market_value": 77175.0,
+        "unrealized": -42525.63,
         "sell_trigger": 0.6,
-        "weight_pct": 20.298,
+        "weight_pct": 20.0742,
         "status": "实时"
       },
       {
@@ -61,12 +61,12 @@
         "ticker": "3320.HK",
         "shares": 17000,
         "avg_cost": 5.227059,
-        "close": 4.54,
-        "change_pct": -0.11,
-        "market_value": 77180.0,
-        "unrealized": -11680.0,
+        "close": 4.66,
+        "change_pct": 2.081,
+        "market_value": 79220.0,
+        "unrealized": -9640.01,
         "sell_trigger": 9.0,
-        "weight_pct": 19.9572,
+        "weight_pct": 20.6061,
         "status": "实时"
       },
       {
@@ -75,12 +75,12 @@
         "ticker": "87001.HK",
         "shares": 258000,
         "avg_cost": 0.427597,
-        "close": 0.29,
-        "change_pct": -10.7692,
-        "market_value": 74820.0,
-        "unrealized": -35500.03,
+        "close": 0.28,
+        "change_pct": -1.7544,
+        "market_value": 72240.0,
+        "unrealized": -38080.03,
         "sell_trigger": 1.0,
-        "weight_pct": 19.347,
+        "weight_pct": 18.7905,
         "status": "实时"
       }
     ]
@@ -547,5 +547,9 @@
         "reason": "🐢🍊低估：剔除净现金PE 3.6倍，PB 0.63倍，净现金200亿，央企医药平台（卫星仓位）"
       }
     ]
+  },
+  "ai_summary": {
+    "ai_decisions_today": 0,
+    "rule_decisions_today": 0
   }
 }
